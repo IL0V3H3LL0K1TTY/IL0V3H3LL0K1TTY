@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @IL0V3H3LL0K1TTY
+- 👋 Hi, I’m Georgia Pendleton
 - 👀 I’m interested in html code
 - 🌱 I’m currently learning how to make my own website
 - 💞️ I’m looking to collaborate on html coding for web browsers and links
